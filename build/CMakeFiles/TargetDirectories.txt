@@ -1,4 +1,0 @@
-/home/mitsuha/epoll_project/build/CMakeFiles/server.dir
-/home/mitsuha/epoll_project/build/CMakeFiles/epoll_server.dir
-/home/mitsuha/epoll_project/build/CMakeFiles/edit_cache.dir
-/home/mitsuha/epoll_project/build/CMakeFiles/rebuild_cache.dir

@@ -1,2 +1,0 @@
-/usr/bin/ar qc libserver.a CMakeFiles/server.dir/src/epoll_server.cpp.o CMakeFiles/server.dir/src/Message.cpp.o CMakeFiles/server.dir/src/TaskQueue.cpp.o CMakeFiles/server.dir/src/ThreadPool.cpp.o
-/usr/bin/ranlib libserver.a
